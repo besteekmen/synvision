@@ -16,8 +16,8 @@ The main research question is:
 
 ## Project Roadmap
 
-- [ ] Reproducible diffusion-based image generation
-- [ ] GPU inference benchmarking and cost analysis
+- [x] Reproducible diffusion-based image generation
+- [x] GPU inference benchmarking and cost analysis
 - [ ] Controlled defect generation
 - [ ] Synthetic image quality and diversity evaluation
 - [ ] Agentic generation and refinement workflows
@@ -56,6 +56,44 @@ uv run python -c "import torch; print(torch.cuda.is_available())"
 For detailed environment setup, dependency installation,
 and GPU configuration instructions, see the
 [Development Environment Setup Guide](docs/setup.md).
+
+## Module 1 — Synthetic Image Generation and GPU Benchmarking
+
+The first experiment establishes a text-to-image generation baseline for industrial defect synthesis using Stable Diffusion v1.5.
+
+### Experimental Results
+
+| Metric | Result |
+|---|---|
+| Model | Stable Diffusion v1.5 |
+| GPU | NVIDIA RTX 4060 Laptop GPU |
+| Resolution | 512 × 512 |
+| Generation attempts | 10 |
+| Median generation time | 3.63 seconds |
+| Peak allocated VRAM | 3.18 GiB |
+| Projected cost per generation at N = 1,000 | ~$0.00075 |
+| Execution | Local GPU |
+
+The cost is a cloud-equivalent estimate based on Nebius preemptible L40S pricing, rather than an actual cloud charge.
+
+### Generated Samples
+
+![Synthetic industrial surface generation](outputs/module01/generated_samples.png)
+
+### Key Findings
+
+While the model successfully generated metallic textures, defect-specific prompt adherence and visual consistency remained limited. One output was also rejected by the built-in safety checker.
+
+These findings motivate further investigation into controlled generation, image-conditioned inpainting, automated quality assessment and regeneration strategies.
+
+### Experiment Resources
+
+- [Experiment notebook](notebooks/module01_generation.ipynb)
+- [Generation manifest](outputs/module01/generation_manifest.json)
+- [Inference metrics](outputs/module01/metrics.csv)
+- [Run metadata](outputs/module01/run_metadata.json)
+- [Cost projection](outputs/module01/cost_projection.csv)
+- [Development environment setup](docs/setup.md)
 
 ## Acknowledgements
 

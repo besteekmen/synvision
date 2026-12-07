@@ -1,0 +1,20 @@
+{
+    "timestamp_utc": "2026-12-07T17:22:36.515315+00:00",
+    "execution_method": "local",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "total_vram_gib": 7.99560546875,
+    "python_version": "3.12.3",
+    "pytorch_version": "2.11.0+cu128",
+    "diffusers_version": "0.43.0",
+    "transformers_version": "5.26.0",
+    "cuda_version": "12.8",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "precision": "torch.float16",
+    "scheduler": "PNDMScheduler",
+    "num_assets": 10,
+    "startup_time_s": 1.1928844189988013,
+    "model_load_time_s": 23.208268909000253,
+    "generation_loop_time_s": 40.5163767289996,
+    "model_weights_cached": true,
+    "warmup_generations": 0
+}

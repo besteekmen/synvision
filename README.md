@@ -53,6 +53,10 @@ Verify CUDA availability:
 uv run python -c "import torch; print(torch.cuda.is_available())"
 ```
 
+For detailed environment setup, dependency installation,
+and GPU configuration instructions, see the
+[Development Environment Setup Guide](docs/setup.md).
+
 ## Acknowledgements
 
 This project is being developed alongside the [Production AI Agents for Media Generation](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) course by DataTalksClub, with additional research-oriented extensions planned.

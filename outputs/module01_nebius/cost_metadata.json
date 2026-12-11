@@ -1,0 +1,40 @@
+{
+    "execution_method": "DevLab",
+    "reference_gpu": "NVIDIA L40S",
+    "region": "eu-north1",
+    "pricing_date": "2026-12-11",
+    "pricing_source": "Nebius DevLab configuration console",
+    "compute_hourly_rate_usd": 1.56,
+    "storage_hourly_rate_usd": 0.01,
+    "devlab_startup_time_s": 543.6,
+    "jupyter_ready_time_s": 642.83,
+    "cuda_initialization_time_s": 0.1169,
+    "model_preparation_time_s": 47.86332822600002,
+    "model_loading_time_s": 0.9769,
+    "median_generation_time_s": 0.8590500389998397,
+    "target_generation_attempts": 1000,
+    "variable_cost_per_attempt_usd": 0.0003722550168999305,
+    "cached_model": {
+        "fixed_time_s": 544.6938,
+        "fixed_cost_usd": 0.23603398,
+        "projected_total_cost_usd": 0.6082889968999305,
+        "projected_cost_per_asset_usd": 0.0006082889968999306
+    },
+    "cold_start": {
+        "fixed_time_s": 592.557128226,
+        "fixed_cost_usd": 0.2567747555646,
+        "projected_total_cost_usd": 0.6290297724645305,
+        "projected_cost_per_asset_usd": 0.0006290297724645305
+    },
+    "homework_answer_usd": 0.000629,
+    "assumptions": {
+        "single_startup": true,
+        "single_model_load": true,
+        "sequential_generation": true,
+        "cost_per_generation_attempt": true,
+        "storage_cost_included": false,
+        "interactive_setup_included": false,
+        "idle_time_included": false,
+        "actual_invoice": false
+    }
+}
